@@ -1,0 +1,55 @@
+
+    .login-container {
+      height: 100vh;
+      display: flex;
+      justify-content: center;
+      align-items: center;
+      direction: rtl;
+      font-family: Arial;
+    }
+
+    .login-form {
+      display: flex;
+      flex-direction: column;
+      gap: 15px;
+      width: 300px;
+    }
+
+    .login-form h2 {
+      text-align: center;
+      color: #333;
+    }
+
+    .login-form input {
+      padding: 10px;
+      font-size: 14px;
+      border: 1px solid #ccc;
+      border-radius: 5px;
+    }
+.go-button{
+display: block;
+padding: 10px;
+font-size: 16px;
+background-color: green;
+color: white;
+text-align: center;
+border-radius: 5px;
+text-decoration: none;
+cursor: pointer;
+
+
+}
+
+
+
+
+
+
+.go-button :hover{
+background-color: #45a049;
+
+
+
+
+
+}

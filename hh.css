@@ -1,0 +1,27 @@
+
+
+.background-container {
+  position: relative;
+  width: 100%;
+  height: 500px;
+}
+
+.animated-background {
+  width: 100%;
+  height: 500px ;
+  display: block;
+}
+
+.text-overlay {
+  position: absolute;
+  top: 20%;
+  left: 50%;
+  transform: translate(-50%, -20%);
+  text-align: center;
+  color: rgb(165, 18, 239);
+   
+  padding: 20px;
+  border-radius: 7px;
+}
+
+

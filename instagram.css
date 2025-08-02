@@ -1,0 +1,73 @@
+
+
+.logo {
+  font-family: 'Segoe UI', cursive;
+  font-size: 40px;
+  font-weight: bold;
+  margin-bottom: 20px;
+  text-align: center;
+}
+
+.text {
+  font-size: 20px;
+  margin-bottom: 30px;
+  text-align: center;
+}
+
+.bold-pink {
+  font-weight: bold;
+  color: deeppink;
+}
+
+.bold-orange {
+  font-weight: bold;
+  color: darkorange;
+  margin: 0 auto 20px auto;
+}
+
+.btn {
+  background-color: #4009b7;
+  color: white;
+  border: none;
+  width: 400px;
+  height: 15px;
+  padding: 15px 30px;
+  font-size: 18px;
+  border-radius: 8px;
+  text-decoration: none;
+  display:block;
+  margin-bottom: 20px;
+  margin: 0 auto 20px auto;
+  text-align: center;
+}
+
+.login-link {
+  color: #385185;
+  font-size: 16px;
+  text-decoration: none;
+  display: block;
+  text-align: center;
+}
+
+.meta {
+  margin-top: 80px;
+  font-size: 14px;
+  color: gray;
+  text-align: center;
+}
+
+.meta-name {
+  color: #f50057;
+  font-weight: bold;
+}
+
+.insta-logo {
+  width: 250px;
+  height: 100px;
+  margin-bottom: 10px;
+  display: block;
+  margin-left: auto;
+  margin-right: auto;
+}
+
+

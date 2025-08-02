@@ -1,0 +1,85 @@
+
+
+.insta-logo {
+  width: 150px;
+  display: block;
+  margin: 40px auto 20px auto;
+}
+
+.login-box {
+  width: 350px;
+  margin: 0 auto;
+  padding: 40px 30px;
+  text-align: center;
+  border-radius: 8px;
+}
+
+.input-box {
+  width: 100%;
+  padding: 10px;
+  margin-bottom: 10px;
+  font-size: 14px;
+  border: 1px solid #ccc;
+  border-radius: 4px;
+}
+
+.login-btn {
+  width: 100%;
+  padding: 10px;
+  background-color: #3897f0;
+  color: white;
+  font-weight: bold;
+  border: none;
+  border-radius: 4px;
+  margin-top: 10px;
+  cursor: pointer;
+}
+
+.separator {
+  display: flex;
+  align-items: center;
+  margin: 20px 0;
+}
+
+.line {
+  flex: 1;
+  height: 1px;
+  background-color: #ccc;
+}
+
+.or {
+  margin: 0 10px;
+  color: gray;
+  font-weight: bold;
+}
+
+.facebook-login {
+  color: #385185;
+  font-weight: bold;
+  text-decoration: none;
+  display: block;
+  margin-bottom: 10px;
+}
+
+.forgot-password {
+  color: #00376b;
+  font-size: 12px;
+  text-decoration: none;
+}
+
+.signup-box {
+  text-align: center;
+  margin: 20px auto;
+  width: 350px;
+  padding: 20px;
+  border: 1px solid #dbdbdb;
+  background-color: white;
+  border-radius: 8px;
+}
+
+.signup-box a {
+  text-decoration: none;
+  color: #0095f6;
+  font-weight: bold;
+}
+
